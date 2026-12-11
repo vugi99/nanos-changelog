@@ -4,10 +4,10 @@
 
 ## 📊 Summary Statistics
 
-- **Total Versions:** 452
-- **Latest Release:** [1.174.1](changelogs/1.174.1.md)
+- **Total Versions:** 453
+- **Latest Release:** [1.174.2](changelogs/1.174.2.md)
 - **Earliest Release:** [0.2.0](changelogs/0.2.0.md)
-- **Last Updated:** 2026-12-09 20:09:07 UTC
+- **Last Updated:** 2026-12-11 22:59:19 UTC
 
 ---
 
@@ -21,6 +21,7 @@
 
 | Version | Release Date | Key Highlights / Summary |
 | :--- | :--- | :--- |
+| **[1.174.2](changelogs/1.174.2.md)** | `2026-12-10` | Attention: the public branch has been updated to the version 1.174.1. |
 | **[1.174.1](changelogs/1.174.1.md)** | `2026-12-07` | Attention: the public branch has been updated to the version 1.173.0. |
 
 ### v1.173
