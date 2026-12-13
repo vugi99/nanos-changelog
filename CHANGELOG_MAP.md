@@ -4,10 +4,10 @@
 
 ## 📊 Summary Statistics
 
-- **Total Versions:** 453
-- **Latest Release:** [1.174.2](changelogs/1.174.2.md)
+- **Total Versions:** 454
+- **Latest Release:** [1.174.3](changelogs/1.174.3.md)
 - **Earliest Release:** [0.2.0](changelogs/0.2.0.md)
-- **Last Updated:** 2026-12-11 22:59:19 UTC
+- **Last Updated:** 2026-12-13 21:01:10 UTC
 
 ---
 
@@ -21,6 +21,7 @@
 
 | Version | Release Date | Key Highlights / Summary |
 | :--- | :--- | :--- |
+| **[1.174.3](changelogs/1.174.3.md)** | `2026-12-12` | Added a new Client event PostTick, a client event that runs after the camera updates each frame. Use it for overlays and... |
 | **[1.174.2](changelogs/1.174.2.md)** | `2026-12-10` | Attention: the public branch has been updated to the version 1.174.1. |
 | **[1.174.1](changelogs/1.174.1.md)** | `2026-12-07` | Attention: the public branch has been updated to the version 1.173.0. |
 
