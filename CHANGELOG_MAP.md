@@ -4,10 +4,10 @@
 
 ## 📊 Summary Statistics
 
-- **Total Versions:** 456
-- **Latest Release:** [1.176.0](changelogs/1.176.0.md)
+- **Total Versions:** 457
+- **Latest Release:** [1.176.1](changelogs/1.176.1.md)
 - **Earliest Release:** [0.2.0](changelogs/0.2.0.md)
-- **Last Updated:** 2026-12-17 12:33:56 UTC
+- **Last Updated:** 2026-12-19 11:37:28 UTC
 
 ---
 
@@ -21,6 +21,7 @@
 
 | Version | Release Date | Key Highlights / Summary |
 | :--- | :--- | :--- |
+| **[1.176.1](changelogs/1.176.1.md)** | `2026-12-19` | Added Assets.Unload() on the client to release assets preloaded with Assets.LoadAsync(). Assets stay in memory while any... |
 | **[1.176.0](changelogs/1.176.0.md)** | `2026-12-16` | Added the new client static class Water with GetSurfaceInfo() (surface location, normal, velocity, depth and immersion a... |
 
 ### v1.175
